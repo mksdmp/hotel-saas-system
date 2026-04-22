@@ -31,21 +31,21 @@ A powerful **multi-vendor hotel management SaaS platform** designed for modern h
 
 ## 📸 Screenshots
 
-### Dashboard
+### Home
 
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshots/home.png)
 
-### Booking Calendar
+### Hotels
 
-![Calendar](screenshots/booking-calendar.png)
+![Calendar](screenshots/hotels.png)
 
-### Check-In Management
+### Admin
 
-![Checkin](screenshots/checkin-list.png)
+![Checkin](screenshots/admin.png)
 
-### Reports & Analytics
+### Vendor
 
-![Reports](screenshots/reports.png)
+![Reports](screenshots/vendor.png)
 
 ---
 
@@ -60,7 +60,7 @@ A powerful **multi-vendor hotel management SaaS platform** designed for modern h
 ## 📞 Contact & Support
 
 📧 Email: [mksingh.singh888@gmail.com](mailto:mksingh.singh888@gmail.com)
-📱 WhatsApp: +91-XXXXXXXXXX
+📱 WhatsApp: +91-9650816169
 
 * Free support: 7 days
 * Paid customization available
